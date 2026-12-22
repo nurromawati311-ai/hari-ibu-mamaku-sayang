@@ -1,2 +1,2 @@
 # hari-ibu-mamaku-sayang
-Website hari ibu untuk mamaku tercinta 
+Hari ibu untuk mamaku tercinta kau adalah sayap pelindung bagi ku tanpa mu aku tidak bisa sebesar sekarang kau bagaikan matahari yang terus bersinar 
